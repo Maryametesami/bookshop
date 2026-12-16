@@ -1,0 +1,68 @@
+# ─────────────────────────────────────────────
+#  فایل .gitignore — نکات امنیتی
+#  همیشه پیش از commit این موارد را بررسی کنید.
+# ─────────────────────────────────────────────
+
+# ── فایل‌های محیط (محلی/شخصی) ─────────────────
+# هرگز فایل‌های .env را در مخزن عمومی قرار ندهید؛
+# این فایل‌ها ممکن است شامل کلید API، رمز عبور یا تنظیمات خصوصی باشند.
+# به‌جای آن فقط .env.example را commit کنید.
+.env
+.env.*
+!.env.example
+*.local
+*.local.*
+config.local.*
+
+# ── وابستگی‌ها ───────────────────────────────
+node_modules/
+**/node_modules/
+
+# ── خروجی ساخت (Build) ──────────────────────
+dist/
+dist-ssr/
+build/
+out/
+.vite/
+**/dist/
+**/build/
+
+# ── فایل‌های لاگ ─────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ── پوشش کد / تست ───────────────────────────
+coverage/
+.nyc_output/
+*.lcov
+.playwright/
+.cypress/
+
+# ── ادیتورها و سیستم‌عامل ────────────────────
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.temp
+
+# ── اسرار / فایل‌های حساس ────────────────────
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+service-account*.json

@@ -1,0 +1,2026 @@
+[
+  {
+    "id": 1,
+    "slug": "cheraghha-ra-man-khamoosh-mikonam",
+    "title": "چراغ‌ها را من خاموش می‌کنم",
+    "authors": [
+      "زویا پیرزاد"
+    ],
+    "translators": [],
+    "publisher": "نشر مرکز",
+    "categorySlug": "iranian-novel",
+    "isbn": "9789643056568",
+    "publishYear": 1404,
+    "pages": 293,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 750000,
+    "discountPercent": 10,
+    "stock": 65,
+    "rating": 4.1,
+    "ratingCount": 1857,
+    "salesCount": 10455,
+    "description": "کلاریس، زنی ارمنی‌تبار در آبادان، در آستانه‌ی تصمیمی بزرگ در زندگی خانوادگی‌اش قرار دارد. نویسنده با نثری ساده و دقیق، روزمرگی‌های یک خانواده و دلهره‌های پنهان آن‌ها را روایت می‌کند. خواندن این رمان حس آشنایی عجیبی با آدم‌های معمولی می‌دهد.",
+    "tags": [
+      "رمان",
+      "خانواده",
+      "آبادان"
+    ],
+    "cover": "/covers/cheraghha-ra-man-khamoosh-mikonam.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/1724"
+  },
+  {
+    "id": 2,
+    "slug": "mesl-e-hame-asrha",
+    "title": "مثل همه عصرها",
+    "authors": [
+      "زویا پیرزاد"
+    ],
+    "translators": [],
+    "publisher": "نشر مرکز",
+    "categorySlug": "iranian-novel",
+    "isbn": "9789643052195",
+    "publishYear": 1404,
+    "pages": 94,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 250000,
+    "discountPercent": 0,
+    "stock": 2,
+    "rating": 4.1,
+    "ratingCount": 143,
+    "salesCount": 1725,
+    "description": "مجموعه‌ای از داستان‌های کوتاه که لحظه‌های ساده‌ی زندگی روزمره را با دقت و لطافت نشان می‌دهد. شخصیت‌ها آدم‌های عادی‌اند، اما زیر سطح آرام قصه‌ها حسرت و دلتنگی موج می‌زند. برای شروع خواندن ادبیات داستانی معاصر انتخاب خوبی است.",
+    "tags": [
+      "داستان کوتاه",
+      "خانواده",
+      "زندگی روزمره"
+    ],
+    "cover": "/covers/mesl-e-hame-asrha.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/1725"
+  },
+  {
+    "id": 3,
+    "slug": "roo-ye-mah-khoda-vand-ra-bebus",
+    "title": "روی ماه خداوند را ببوس",
+    "authors": [
+      "مصطفی مستور"
+    ],
+    "translators": [],
+    "publisher": "نشر مرکز",
+    "categorySlug": "iranian-novel",
+    "isbn": "9789643055745",
+    "publishYear": 1403,
+    "pages": 114,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 250000,
+    "discountPercent": 0,
+    "stock": 12,
+    "rating": 3.9,
+    "ratingCount": 2121,
+    "salesCount": 3466,
+    "description": "رمانی عاشقانه و فلسفی از مصطفی مستور که پرسش‌هایی درباره‌ی ایمان، تردید و دوست داشتن مطرح می‌کند. روایت کوتاه و روان کتاب را می‌توان در یک نشست خواند. مستور بیشتر از پاسخ دادن، خواننده را به فکر کردن وامی‌دارد.",
+    "tags": [
+      "رمان",
+      "عشق",
+      "ادبیات معاصر"
+    ],
+    "cover": "/covers/roo-ye-mah-khoda-vand-ra-bebus.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/10880"
+  },
+  {
+    "id": 4,
+    "slug": "man-danaye-kol-hastam",
+    "title": "من دانای کل هستم",
+    "authors": [
+      "مصطفی مستور"
+    ],
+    "translators": [],
+    "publisher": "نشر چشمه",
+    "categorySlug": "iranian-novel",
+    "isbn": "9786220101147",
+    "publishYear": 1405,
+    "pages": 98,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 295000,
+    "discountPercent": 0,
+    "stock": 58,
+    "rating": 3.7,
+    "ratingCount": 1045,
+    "salesCount": 5842,
+    "description": "کتابی کوتاه از مصطفی مستور که با نگاهی بازیگوشانه به نقش راوی و ساختن قصه می‌پردازد. زبان کتاب ساده و صمیمی است و در عین حال خواننده را به تأمل درباره‌ی روایت وامی‌دارد.",
+    "tags": [
+      "داستان",
+      "ادبیات معاصر",
+      "راوی"
+    ],
+    "cover": "/covers/man-danaye-kol-hastam.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/12379"
+  },
+  {
+    "id": 5,
+    "slug": "savushun",
+    "title": "سووشون",
+    "authors": [
+      "سیمین دانشور"
+    ],
+    "translators": [],
+    "publisher": "انتشارات خوارزمی",
+    "categorySlug": "iranian-novel",
+    "isbn": "9789644870057",
+    "publishYear": 1405,
+    "pages": 307,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 930000,
+    "discountPercent": 20,
+    "stock": 77,
+    "rating": 3.7,
+    "ratingCount": 1254,
+    "salesCount": 9809,
+    "description": "داستان زری، همسر یک ملاک روشنفکر در شیراز دوران اشغال ایران در جنگ جهانی دوم است. مقاومت یوسف در برابر فشارهای بیگانگان و قدرتمندان محلی، زندگی خانواده را دگرگون می‌کند. سیمین دانشور با این کتاب نخستین رمان‌نویس زن ایرانی شناخته شد.",
+    "tags": [
+      "رمان",
+      "شیراز",
+      "کلاسیک معاصر"
+    ],
+    "cover": "/covers/savushun.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/1502"
+  },
+  {
+    "id": 6,
+    "slug": "nimeh-ye-gayeb",
+    "title": "نیمه‌ی غایب",
+    "authors": [
+      "حسین سناپور"
+    ],
+    "translators": [],
+    "publisher": "نشر چشمه",
+    "categorySlug": "iranian-novel",
+    "isbn": "9789645571038",
+    "publishYear": 1404,
+    "pages": 324,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 480000,
+    "discountPercent": 0,
+    "stock": 76,
+    "rating": 3.9,
+    "ratingCount": 211,
+    "salesCount": 4414,
+    "description": "رمانی از حسین سناپور درباره‌ی جست‌وجوی هویت و گذشته‌ای که تکه‌هایی از آن گم شده است. ساختار روایت خواننده را وادار می‌کند قطعه‌های پازل را خودش کنار هم بگذارد. اثری برای خوانندگانی که رمان‌های پیچیده‌تر را دوست دارند.",
+    "tags": [
+      "رمان",
+      "هویت",
+      "ادبیات معاصر"
+    ],
+    "cover": "/covers/nimeh-ye-gayeb.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/7881"
+  },
+  {
+    "id": 7,
+    "slug": "khane-ye-edrisiha",
+    "title": "خانه ادریسی‌ها",
+    "authors": [
+      "غزاله علیزاده"
+    ],
+    "translators": [],
+    "publisher": "انتشارات توس",
+    "categorySlug": "iranian-novel",
+    "isbn": "9789643155131",
+    "publishYear": 1405,
+    "pages": 608,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 1200000,
+    "discountPercent": 0,
+    "stock": 0,
+    "rating": 4.3,
+    "ratingCount": 1404,
+    "salesCount": 1036,
+    "description": "رمانی بلند و پرجزئیات درباره‌ی یک خانواده و خانه‌ای قدیمی و فروپاشی تدریجی آن‌ها. غزاله علیزاده با زبانی شاعرانه، خاطره و زمان را در هم می‌تند. کتاب به حوصله و تمرکز نیاز دارد، اما پاداش خواندنش بزرگ است.",
+    "tags": [
+      "رمان",
+      "خانواده",
+      "ادبیات معاصر"
+    ],
+    "cover": "/covers/khane-ye-edrisiha.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/9178"
+  },
+  {
+    "id": 8,
+    "slug": "zamin-e-sukhteh",
+    "title": "زمین سوخته",
+    "authors": [
+      "احمد محمود"
+    ],
+    "translators": [],
+    "publisher": "انتشارات معین",
+    "categorySlug": "iranian-novel",
+    "isbn": "9789645643490",
+    "publishYear": 1404,
+    "pages": 329,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 1100000,
+    "discountPercent": 0,
+    "stock": 0,
+    "rating": 4.1,
+    "ratingCount": 95,
+    "salesCount": 496,
+    "description": "رمانی از احمد محمود درباره‌ی روزهای آغاز جنگ در جنوب ایران و زندگی مردم عادی زیر فشار آن. نویسنده از دل جزئیات روزمره، ترس و امید آدم‌ها را نشان می‌دهد. از مهم‌ترین رمان‌های دوران جنگ در ادبیات معاصر فارسی است.",
+    "tags": [
+      "رمان",
+      "جنگ",
+      "اهواز"
+    ],
+    "cover": "/covers/zamin-e-sukhteh.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/19344"
+  },
+  {
+    "id": 9,
+    "slug": "adat-mikonim",
+    "title": "عادت می‌کنیم",
+    "authors": [
+      "زویا پیرزاد"
+    ],
+    "translators": [],
+    "publisher": "نشر مرکز",
+    "categorySlug": "iranian-novel",
+    "isbn": "9789643057985",
+    "publishYear": 1404,
+    "pages": 266,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 690000,
+    "discountPercent": 0,
+    "stock": 103,
+    "rating": 3.4,
+    "ratingCount": 2073,
+    "salesCount": 3290,
+    "description": "مجموعه داستانی که نشان می‌دهد آدم‌ها چطور با فقدان، تنهایی و تغییر کنار می‌آیند. قصه‌ها آرام و بی‌ادعا هستند و جزئیات کوچک بار عاطفی بزرگی پیدا می‌کنند.",
+    "tags": [
+      "داستان کوتاه",
+      "خانواده",
+      "زندگی روزمره"
+    ],
+    "cover": "/covers/adat-mikonim.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/1728"
+  },
+  {
+    "id": 10,
+    "slug": "golestan-e-saadi",
+    "title": "گلستان سعدی",
+    "authors": [
+      "سعدی"
+    ],
+    "translators": [],
+    "publisher": "انتشارات صفی‌علیشاه",
+    "categorySlug": "persian-classics",
+    "isbn": "9789645626318",
+    "publishYear": 1405,
+    "pages": 695,
+    "coverType": "گالینگور",
+    "isTranslated": false,
+    "price": 1950000,
+    "discountPercent": 0,
+    "stock": 63,
+    "rating": 4.3,
+    "ratingCount": 1907,
+    "salesCount": 1614,
+    "description": "گلستان مجموعه‌ای از حکایت‌ها و پندهاست که سعدی در هشت باب و با نثر مسجع آمیخته به شعر نوشته است. این چاپ با تصحیح و توضیحات، خواندن متن را برای امروزی‌ها آسان می‌کند. کتابی برای هر کسی که می‌خواهد زبان و حکمت فارسی را از نزدیک بشناسد.",
+    "tags": [
+      "نثر کلاسیک",
+      "سعدی",
+      "حکایت"
+    ],
+    "cover": "/covers/golestan-e-saadi.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/37822"
+  },
+  {
+    "id": 11,
+    "slug": "boostan-e-saadi",
+    "title": "بوستان سعدی",
+    "authors": [
+      "سعدی"
+    ],
+    "translators": [],
+    "publisher": "انتشارات خوارزمی",
+    "categorySlug": "persian-classics",
+    "isbn": "9789644870439",
+    "publishYear": 1404,
+    "pages": 618,
+    "coverType": "گالینگور",
+    "isTranslated": false,
+    "price": 2800000,
+    "discountPercent": 0,
+    "stock": 103,
+    "rating": 4.1,
+    "ratingCount": 1990,
+    "salesCount": 10215,
+    "description": "بوستان یا سعدی‌نامه منظومه‌ای در ده باب درباره‌ی عدل، احسان، تواضع و قناعت است. سعدی مضمون‌های اخلاقی را در قالب حکایت‌های کوتاه و دلنشین می‌آورد. این چاپ با شرح و توضیح، برای مطالعه‌ی دقیق مناسب است.",
+    "tags": [
+      "شعر کلاسیک",
+      "سعدی",
+      "اخلاق"
+    ],
+    "cover": "/covers/boostan-e-saadi.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/16142"
+  },
+  {
+    "id": 12,
+    "slug": "robaiyat-e-khayyam",
+    "title": "رباعیات خیام",
+    "authors": [
+      "عمر خیام"
+    ],
+    "translators": [],
+    "publisher": "نشر خوب",
+    "categorySlug": "persian-classics",
+    "isbn": "9786226983952",
+    "publishYear": 1404,
+    "pages": 180,
+    "coverType": "گالینگور",
+    "isTranslated": false,
+    "price": 790000,
+    "discountPercent": 0,
+    "stock": 30,
+    "rating": 4.7,
+    "ratingCount": 460,
+    "salesCount": 8193,
+    "description": "گزیده‌ای از رباعی‌های منسوب به عمر خیام با موضوع گذر عمر، مرگ و شادی لحظه. زبان رباعی‌ها کوتاه و تأثیرگذار است و قرن‌هاست خوانندگان بسیاری را به خود جذب کرده است. چاپی نفیس و مناسب هدیه دادن.",
+    "tags": [
+      "شعر کلاسیک",
+      "خیام",
+      "رباعی"
+    ],
+    "cover": "/covers/robaiyat-e-khayyam.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/142764"
+  },
+  {
+    "id": 13,
+    "slug": "mantegh-ot-tayr",
+    "title": "منطق‌الطیر عطار",
+    "authors": [
+      "فریدالدین عطار نیشابوری"
+    ],
+    "translators": [],
+    "publisher": "انتشارات سمت",
+    "categorySlug": "persian-classics",
+    "isbn": "9789645306401",
+    "publishYear": 1404,
+    "pages": 620,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 845000,
+    "discountPercent": 0,
+    "stock": 0,
+    "rating": 4,
+    "ratingCount": 1682,
+    "salesCount": 12808,
+    "description": "پرندگان به رهبری هدهد برای یافتن سیمرغ، پادشاه خود، راهی سفری دشوار می‌شوند و از هفت وادی می‌گذرند. عطار در این منظومه‌ی تمثیلی مسیر شناخت خود و حقیقت را روایت می‌کند. این چاپ دانشگاهی با تصحیح و شرح همراه است.",
+    "tags": [
+      "عرفان",
+      "عطار",
+      "منظومه"
+    ],
+    "cover": "/covers/mantegh-ot-tayr.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/132595"
+  },
+  {
+    "id": 14,
+    "slug": "gozide-ye-ghazaliyat-e-saadi",
+    "title": "گزیده غزلیات سعدی",
+    "authors": [
+      "سعدی"
+    ],
+    "translators": [],
+    "publisher": "نشر قطره",
+    "categorySlug": "persian-classics",
+    "isbn": "9789643410193",
+    "publishYear": 1404,
+    "pages": 294,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 1230000,
+    "discountPercent": 0,
+    "stock": 15,
+    "rating": 4.7,
+    "ratingCount": 396,
+    "salesCount": 4618,
+    "description": "گزیده‌ای از زیباترین غزل‌های سعدی با شرح واژه‌ها و ابیات دشوار. غزل‌های او نمونه‌ی کمال بیان عاشقانه در زبان فارسی‌اند و همچنان برای خواننده‌ی امروز تازگی دارند.",
+    "tags": [
+      "غزل",
+      "سعدی",
+      "شعر کلاسیک"
+    ],
+    "cover": "/covers/gozide-ye-ghazaliyat-e-saadi.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/15636"
+  },
+  {
+    "id": 15,
+    "slug": "zehn-o-zaban-e-hafez",
+    "title": "ذهن و زبان حافظ",
+    "authors": [
+      "بهاءالدین خرمشاهی"
+    ],
+    "translators": [],
+    "publisher": "نشر ناهید",
+    "categorySlug": "persian-classics",
+    "isbn": "9789646205185",
+    "publishYear": 1403,
+    "pages": 707,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 1200000,
+    "discountPercent": 0,
+    "stock": 20,
+    "rating": 3.8,
+    "ratingCount": 198,
+    "salesCount": 11372,
+    "description": "بهاءالدین خرمشاهی در این کتاب ویژگی‌های زبان و اندیشه‌ی حافظ، از ایهام و تناقض تا نحوه‌ی ساخت غزل‌هایش را تحلیل می‌کند. این چاپ با افزودن چند مقاله‌ی تازه، برای هر دوست‌دار حافظ مرجعی خواندنی است.",
+    "tags": [
+      "حافظ",
+      "نقد ادبی",
+      "غزل"
+    ],
+    "cover": "/covers/zehn-o-zaban-e-hafez.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/6243"
+  },
+  {
+    "id": 16,
+    "slug": "yaddasht-haye-hafez",
+    "title": "یادداشت‌های حافظ",
+    "authors": [
+      "سیروس شمیسا"
+    ],
+    "translators": [],
+    "publisher": "نشر میترا",
+    "categorySlug": "persian-classics",
+    "isbn": "9789648417609",
+    "publishYear": 1395,
+    "pages": 464,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 750000,
+    "discountPercent": 0,
+    "stock": 83,
+    "rating": 4.7,
+    "ratingCount": 429,
+    "salesCount": 1729,
+    "description": "سیروس شمیسا در این کتاب به شرح و توضیح غزل‌ها و بیت‌های دشوار حافظ می‌پردازد و ارتباط آن‌ها را با فرهنگ و ادب فارسی روشن می‌کند. راهنمای خوبی برای خواندن همراه با دیوان.",
+    "tags": [
+      "حافظ",
+      "شرح",
+      "غزل"
+    ],
+    "cover": "/covers/yaddasht-haye-hafez.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/14188"
+  },
+  {
+    "id": 17,
+    "slug": "marg-e-ivan-ilyich",
+    "title": "مرگ ایوان ایلیچ",
+    "authors": [
+      "لئو تولستوی"
+    ],
+    "translators": [
+      "سروش حبیبی"
+    ],
+    "publisher": "نشر چشمه",
+    "categorySlug": "translated-novel",
+    "isbn": "9789643625849",
+    "publishYear": 1405,
+    "pages": 104,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 340000,
+    "discountPercent": 25,
+    "stock": 47,
+    "rating": 4.2,
+    "ratingCount": 1596,
+    "salesCount": 6680,
+    "description": "قاضی موفقی که زندگی‌اش را به‌خوبی سامان داده، با بیماری روبه‌رو می‌شود و ناگهان معنای عمرش را زیر سؤال می‌برد. تولستوی در این رمان کوتاه از مرگ و زندگی بی‌پیرایه می‌گوید. کتابی کوتاه اما بسیار تکان‌دهنده.",
+    "tags": [
+      "رمان کوتاه",
+      "ادبیات روسیه",
+      "تولستوی"
+    ],
+    "cover": "/covers/marg-e-ivan-ilyich.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/1036"
+  },
+  {
+    "id": 18,
+    "slug": "mooshha-va-adamha",
+    "title": "موش‌ها و آدم‌ها",
+    "authors": [
+      "جان اشتاین بک"
+    ],
+    "translators": [
+      "سروش حبیبی"
+    ],
+    "publisher": "نشر ماهی",
+    "categorySlug": "translated-novel",
+    "isbn": "9789642091522",
+    "publishYear": 1404,
+    "pages": 160,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 350000,
+    "discountPercent": 0,
+    "stock": 2,
+    "rating": 4.5,
+    "ratingCount": 409,
+    "salesCount": 2563,
+    "description": "جرج و لنی دو کارگر فصلی‌اند که رؤیای داشتن مزرعه‌ای کوچک را در سر دارند. دوستی آن‌ها در دوران رکود بزرگ آمریکا با آزمون‌های سختی روبه‌رو می‌شود. استاین‌بک داستانی ساده و تلخ درباره‌ی رؤیا و ناکامی نوشته است.",
+    "tags": [
+      "رمان",
+      "ادبیات آمریکا",
+      "دوستی"
+    ],
+    "cover": "/covers/mooshha-va-adamha.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/1035"
+  },
+  {
+    "id": 19,
+    "slug": "jenayat-va-mokafat",
+    "title": "جنایت و مکافات",
+    "authors": [
+      "فئودور داستایفسکی"
+    ],
+    "translators": [
+      "اصغر رستگار"
+    ],
+    "publisher": "نشر نگاه",
+    "categorySlug": "translated-novel",
+    "isbn": "9789643517397",
+    "publishYear": 1405,
+    "pages": 639,
+    "coverType": "گالینگور",
+    "isTranslated": true,
+    "price": 1875000,
+    "discountPercent": 15,
+    "stock": 32,
+    "rating": 4.2,
+    "ratingCount": 1604,
+    "salesCount": 11285,
+    "description": "راسکولنیکف، دانشجوی فقیری در پترزبورگ، برای اثبات نظریه‌ای دست به جنایتی می‌زند و بعد زیر بار عذاب وجدان می‌شکند. داستایفسکی با کاوش در ذهن شخصیت اصلی، رمانی روانشناسانه و پرتنش آفریده است. از شاهکارهای ادبیات جهان.",
+    "tags": [
+      "رمان",
+      "ادبیات روسیه",
+      "داستایفسکی"
+    ],
+    "cover": "/covers/jenayat-va-mokafat.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/849"
+  },
+  {
+    "id": 20,
+    "slug": "nazanin",
+    "title": "نازنین",
+    "authors": [
+      "فئودور داستایفسکی"
+    ],
+    "translators": [
+      "یلدا بیدختی نژاد"
+    ],
+    "publisher": "نشر چشمه",
+    "categorySlug": "translated-novel",
+    "isbn": "9786220110149",
+    "publishYear": 1405,
+    "pages": 95,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 350000,
+    "discountPercent": 0,
+    "stock": 37,
+    "rating": 4.1,
+    "ratingCount": 1324,
+    "salesCount": 2941,
+    "description": "داستان بلندی از داستایفسکی درباره‌ی رابطه‌ی دشوار یک زوج و تلاش مرد برای فهمیدن اتفاقی که افتاده است. کتاب کوتاه است، اما کشمکش درونی راوی خواننده را تا پایان با خود می‌برد.",
+    "tags": [
+      "داستان بلند",
+      "ادبیات روسیه",
+      "داستایفسکی"
+    ],
+    "cover": "/covers/nazanin.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/86523"
+  },
+  {
+    "id": 21,
+    "slug": "honarmandi-az-jahan-e-shenavar",
+    "title": "هنرمندی از جهان شناور",
+    "authors": [
+      "کازوئو ایشی گورو"
+    ],
+    "translators": [
+      "یاسین محمدی"
+    ],
+    "publisher": "نشر افراز",
+    "categorySlug": "translated-novel",
+    "isbn": "9789642436750",
+    "publishYear": 1398,
+    "pages": 272,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 900000,
+    "discountPercent": 0,
+    "stock": 80,
+    "rating": 4.5,
+    "ratingCount": 1612,
+    "salesCount": 1880,
+    "description": "نقاشی سالخورده در ژاپن پس از جنگ به گذشته‌ی خود و انتخاب‌هایش نگاه می‌کند. ایشی‌گورو از زبان راوی‌ای که کاملاً قابل اعتماد نیست، درباره‌ی حافظه، مسئولیت و تغییر دوران می‌نویسد.",
+    "tags": [
+      "رمان",
+      "ادبیات ژاپن",
+      "ایشی‌گورو"
+    ],
+    "cover": "/covers/honarmandi-az-jahan-e-shenavar.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/222"
+  },
+  {
+    "id": 22,
+    "slug": "manzar-e-parideh-rang-e-tapeha",
+    "title": "منظر پریده‌رنگ تپه‌ها",
+    "authors": [
+      "کازوئو ایشی گورو"
+    ],
+    "translators": [
+      "امیر امجد"
+    ],
+    "publisher": "نشر نیلا",
+    "categorySlug": "translated-novel",
+    "isbn": "9789646900158",
+    "publishYear": 1403,
+    "pages": 204,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 300000,
+    "discountPercent": 0,
+    "stock": 60,
+    "rating": 3.9,
+    "ratingCount": 1102,
+    "salesCount": 8449,
+    "description": "زنی ژاپنی که اکنون در انگلستان زندگی می‌کند، خاطرات سال‌های پس از جنگ در ناگاساکی را مرور می‌کند. نخستین رمان ایشی‌گورو با لحنی آرام، لایه‌هایی از اندوه و پنهان‌کاری را آشکار می‌کند.",
+    "tags": [
+      "رمان",
+      "ادبیات ژاپن",
+      "ایشی‌گورو"
+    ],
+    "cover": "/covers/manzar-e-parideh-rang-e-tapeha.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/230"
+  },
+  {
+    "id": 23,
+    "slug": "jonathan-morgh-e-daryaei",
+    "title": "جاناتان مرغ دریایی",
+    "authors": [
+      "ریچارد باخ"
+    ],
+    "translators": [
+      "کاوه میرعباسی"
+    ],
+    "publisher": "نشر نی",
+    "categorySlug": "translated-novel",
+    "isbn": "9789641854265",
+    "publishYear": 1404,
+    "pages": 95,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 240000,
+    "discountPercent": 0,
+    "stock": 14,
+    "rating": 4.1,
+    "ratingCount": 56,
+    "salesCount": 3693,
+    "description": "مرغ دریایی‌ای که به جای دنبال‌کردن غذا می‌خواهد پرواز را به کمال برساند، از گله رانده می‌شود. ریچارد باخ در این قصه‌ی تمثیلی از شور یادگرفتن، آزادی و رها شدن از عادت‌ها حرف می‌زند.",
+    "tags": [
+      "داستان تمثیلی",
+      "پرواز",
+      "آزادی"
+    ],
+    "cover": "/covers/jonathan-morgh-e-daryaei.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/761"
+  },
+  {
+    "id": 24,
+    "slug": "ayeneh-dar-ayeneh",
+    "title": "آینه در آینه",
+    "authors": [
+      "امیرهوشنگ ابتهاج"
+    ],
+    "translators": [],
+    "publisher": "نشر چشمه",
+    "categorySlug": "contemporary-poetry",
+    "isbn": "9789646194212",
+    "publishYear": 1405,
+    "pages": 220,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 550000,
+    "discountPercent": 0,
+    "stock": 44,
+    "rating": 4.4,
+    "ratingCount": 747,
+    "salesCount": 10100,
+    "description": "مجموعه‌ای از اشعار امیرهوشنگ ابتهاج (ه. ا. سایه) که غزل کلاسیک را با زبان و حس امروزی می‌آمیزد. شعرها از عشق، غربت و امید می‌گویند و بسیاری از آن‌ها در حافظه‌ی فرهنگی مردم ماندگار شده‌اند.",
+    "tags": [
+      "شعر نو",
+      "غزل نو",
+      "ابتهاج"
+    ],
+    "cover": "/covers/ayeneh-dar-ayeneh.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/8053"
+  },
+  {
+    "id": 25,
+    "slug": "bargozide-ye-sher-haye-nima",
+    "title": "برگزیده شعرهای نیما یوشیج",
+    "authors": [
+      "نیما یوشیج"
+    ],
+    "translators": [],
+    "publisher": "کانون پرورش فکری کودکان و نوجوانان",
+    "categorySlug": "contemporary-poetry",
+    "isbn": "9789644323515",
+    "publishYear": 1403,
+    "pages": 87,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 40000,
+    "discountPercent": 0,
+    "stock": 119,
+    "rating": 3.8,
+    "ratingCount": 2249,
+    "salesCount": 3302,
+    "description": "گزیده‌ای کوچک و ارزان از شعرهای نیما یوشیج، پدر شعر نو فارسی. خواننده با نمونه‌هایی از آثار او آشنا می‌شود که وزن و قالب سنتی را شکستند و راه تازه‌ای باز کردند.",
+    "tags": [
+      "شعر نو",
+      "نیما",
+      "برگزیده"
+    ],
+    "cover": "/covers/bargozide-ye-sher-haye-nima.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/108860"
+  },
+  {
+    "id": 26,
+    "slug": "si-sher-akhavan",
+    "title": "سی شعر: اخوان",
+    "authors": [
+      "مهدی اخوان ثالث"
+    ],
+    "translators": [],
+    "publisher": "نشر شهر قلم",
+    "categorySlug": "contemporary-poetry",
+    "isbn": "9786003208537",
+    "publishYear": 1402,
+    "pages": 136,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 430000,
+    "discountPercent": 0,
+    "stock": 8,
+    "rating": 4.3,
+    "ratingCount": 2424,
+    "salesCount": 13125,
+    "description": "سی شعر برگزیده از مهدی اخوان ثالث (م. امید) با نگاهی استوار و حماسی به تنهایی، شکست و امید. کتاب مدخل مناسبی برای آشنایی با صدای خاص او در شعر نیمایی است.",
+    "tags": [
+      "شعر نو",
+      "اخوان ثالث",
+      "برگزیده"
+    ],
+    "cover": "/covers/si-sher-akhavan.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/193380"
+  },
+  {
+    "id": 27,
+    "slug": "montakhab-ash-ar-e-parvin-etesami",
+    "title": "منتخب اشعار پروین اعتصامی",
+    "authors": [
+      "پروین اعتصامی"
+    ],
+    "translators": [],
+    "publisher": "نشر نگاه آشنا",
+    "categorySlug": "contemporary-poetry",
+    "isbn": "9786008181620",
+    "publishYear": 1397,
+    "pages": 120,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 360000,
+    "discountPercent": 0,
+    "stock": 29,
+    "rating": 4.3,
+    "ratingCount": 212,
+    "salesCount": 1288,
+    "description": "گزیده‌ای از قطعه‌ها و مناظره‌های پروین اعتصامی که با زبان ساده، به عدالت اجتماعی، دانش و اخلاق می‌پردازند. شعرهای او برای نوجوانان و بزرگسالان یکسان خواندنی است.",
+    "tags": [
+      "مناظره",
+      "پروین اعتصامی",
+      "برگزیده"
+    ],
+    "cover": "/covers/montakhab-ash-ar-e-parvin-etesami.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/134360"
+  },
+  {
+    "id": 28,
+    "slug": "montakhab-ash-ar-e-malek-osh-shoara-bahar",
+    "title": "منتخب اشعار ملک‌الشعرای بهار",
+    "authors": [
+      "ملک‌الشعرای بهار"
+    ],
+    "translators": [],
+    "publisher": "نشر نگاه آشنا",
+    "categorySlug": "contemporary-poetry",
+    "isbn": "9786008181729",
+    "publishYear": 1397,
+    "pages": 120,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 360000,
+    "discountPercent": 0,
+    "stock": 47,
+    "rating": 4.4,
+    "ratingCount": 1875,
+    "salesCount": 1540,
+    "description": "گزیده‌ای از قصیده‌ها و قطعه‌های محمدتقی بهار که در آن‌ها سنت شعر فارسی با مضمون‌های سیاسی و اجتماعی دوره‌ی مشروطه پیوند می‌خورد. مناسب برای آشنایی با شعر آغاز قرن چهاردهم.",
+    "tags": [
+      "قصیده",
+      "بهار",
+      "برگزیده"
+    ],
+    "cover": "/covers/montakhab-ash-ar-e-malek-osh-shoara-bahar.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/134374"
+  },
+  {
+    "id": 29,
+    "slug": "sedaye-paye-ab",
+    "title": "صدای پای آب",
+    "authors": [
+      "سهراب سپهری"
+    ],
+    "translators": [],
+    "publisher": "کانون پرورش فکری کودکان و نوجوانان",
+    "categorySlug": "contemporary-poetry",
+    "isbn": "9789643910433",
+    "publishYear": 1384,
+    "pages": 24,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 8000,
+    "discountPercent": 0,
+    "stock": 113,
+    "rating": 4.4,
+    "ratingCount": 31,
+    "salesCount": 10219,
+    "description": "شعر «صدای پای آب» از سهراب سپهری در قالب کتابی کوچک و ارزان. تصویرهای ساده و پاک او از طبیعت، معصومیت و نگاه تازه به زندگی، خواننده را به دقت در چیزهای کوچک دعوت می‌کند.",
+    "tags": [
+      "شعر نو",
+      "سپهری",
+      "طبیعت"
+    ],
+    "cover": "/covers/sedaye-paye-ab.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/28093"
+  },
+  {
+    "id": 30,
+    "slug": "ruzegaran",
+    "title": "روزگاران",
+    "authors": [
+      "عبدالحسین زرین کوب"
+    ],
+    "translators": [],
+    "publisher": "انتشارات سخن",
+    "categorySlug": "history",
+    "isbn": "9789646961111",
+    "publishYear": 1402,
+    "pages": 1014,
+    "coverType": "گالینگور",
+    "isTranslated": false,
+    "price": 5500000,
+    "discountPercent": 0,
+    "stock": 80,
+    "rating": 4.3,
+    "ratingCount": 891,
+    "salesCount": 1990,
+    "description": "تاریخ ایران از آغاز تا پایان سلطنت پهلوی به قلم عبدالحسین زرین‌کوب با نثری روان و شیوا. نویسنده رویدادها را در کنار فرهنگ و اندیشه‌ی هر دوره توضیح می‌دهد. مرجعی ارزشمند برای علاقه‌مندان تاریخ.",
+    "tags": [
+      "تاریخ ایران",
+      "زرین‌کوب",
+      "مرجع"
+    ],
+    "cover": "/covers/ruzegaran.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/2221"
+  },
+  {
+    "id": 31,
+    "slug": "do-gharn-sokut",
+    "title": "دو قرن سکوت",
+    "authors": [
+      "عبدالحسین زرین کوب"
+    ],
+    "translators": [],
+    "publisher": "انتشارات سخن",
+    "categorySlug": "history",
+    "isbn": "9789643725549",
+    "publishYear": 1405,
+    "pages": 372,
+    "coverType": "گالینگور",
+    "isTranslated": false,
+    "price": 1750000,
+    "discountPercent": 0,
+    "stock": 108,
+    "rating": 3.5,
+    "ratingCount": 1158,
+    "salesCount": 11771,
+    "description": "تاریخ ایران از ورود اسلام تا ظهور دولت‌های مستقل ایرانی. زرین‌کوب به پرسش دشوار «در دو قرن نخست چه بر ایران گذشت؟» با تکیه بر منابع کهن پاسخ می‌دهد.",
+    "tags": [
+      "تاریخ ایران",
+      "زرین‌کوب",
+      "قرن‌های نخست اسلامی"
+    ],
+    "cover": "/covers/do-gharn-sokut.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/2211"
+  },
+  {
+    "id": 32,
+    "slug": "iranian",
+    "title": "ایرانیان",
+    "authors": [
+      "همایون کاتوزیان"
+    ],
+    "translators": [
+      "حسین شهیدی"
+    ],
+    "publisher": "نشر مرکز",
+    "categorySlug": "history",
+    "isbn": "9789642131389",
+    "publishYear": 1405,
+    "pages": 416,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 950000,
+    "discountPercent": 14,
+    "stock": 17,
+    "rating": 3.4,
+    "ratingCount": 956,
+    "salesCount": 8958,
+    "description": "همایون کاتوزیان در این کتاب تاریخ ایران را از دوران باستان تا امروز با نگاهی جامعه‌شناسانه مرور می‌کند. تحلیل او از ساختار قدرت و جامعه ایران بحث‌های بسیاری برانگیخته است.",
+    "tags": [
+      "تاریخ ایران",
+      "جامعه",
+      "تحلیل"
+    ],
+    "cover": "/covers/iranian.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/7627"
+  },
+  {
+    "id": 33,
+    "slug": "ensan-e-kheradmand",
+    "title": "انسان خردمند",
+    "authors": [
+      "یووال نوح هراری"
+    ],
+    "translators": [
+      "نیک گرگین"
+    ],
+    "publisher": "فرهنگ نشر نو",
+    "categorySlug": "history",
+    "isbn": "9786008547037",
+    "publishYear": 1404,
+    "pages": 624,
+    "coverType": "گالینگور",
+    "isTranslated": true,
+    "price": 110000,
+    "discountPercent": 0,
+    "stock": 0,
+    "rating": 4.1,
+    "ratingCount": 1632,
+    "salesCount": 2373,
+    "description": "یووال نوح هراری تاریخ نوع انسان را از انقلاب شناختی تا امروز روایت می‌کند. کتاب با زبانی روان به پرسش‌هایی چون چرایی پیدایش کشاورزی، پول و دولت می‌پردازد. از پرفروش‌ترین کتاب‌های تاریخ عمومی در سال‌های اخیر.",
+    "tags": [
+      "تاریخ جهان",
+      "انسان",
+      "پرفروش"
+    ],
+    "cover": "/covers/ensan-e-kheradmand.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/976"
+  },
+  {
+    "id": 34,
+    "slug": "tarikh-e-jahan",
+    "title": "تاریخ جهان",
+    "authors": [
+      "فیلیپه فرناندس آرمستو"
+    ],
+    "translators": [
+      "شهربانو صارمی"
+    ],
+    "publisher": "نشر ققنوس",
+    "categorySlug": "history",
+    "isbn": "9786002780621",
+    "publishYear": 1404,
+    "pages": 1006,
+    "coverType": "گالینگور",
+    "isTranslated": true,
+    "price": 2200000,
+    "discountPercent": 12,
+    "stock": 27,
+    "rating": 4.4,
+    "ratingCount": 559,
+    "salesCount": 4381,
+    "description": "مروری یک‌جلدی و مصور بر تاریخ جهان از پیدایش تمدن‌ها تا دوران معاصر. رویدادها در کنار نقشه‌ها و تصاویر روایت می‌شوند و کتاب برای مراجعه‌ی مکرر مناسب است.",
+    "tags": [
+      "تاریخ جهان",
+      "مرجع",
+      "تمدن"
+    ],
+    "cover": "/covers/tarikh-e-jahan.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/24084"
+  },
+  {
+    "id": 35,
+    "slug": "negahi-be-tarikh-e-jahan",
+    "title": "نگاهی به تاریخ جهان",
+    "authors": [
+      "جواهر لعل نهرو"
+    ],
+    "translators": [
+      "محمود تفضلی"
+    ],
+    "publisher": "انتشارات امیرکبیر",
+    "categorySlug": "history",
+    "isbn": "9789640002254",
+    "publishYear": 1404,
+    "pages": 1894,
+    "coverType": "گالینگور",
+    "isTranslated": true,
+    "price": 4500000,
+    "discountPercent": 0,
+    "stock": 87,
+    "rating": 4.4,
+    "ratingCount": 278,
+    "salesCount": 6986,
+    "description": "مجموعه‌ی نامه‌های جواهر لعل نهرو به دخترش درباره‌ی تاریخ بشر. نهرو از زندان با نگاهی انسان‌دوستانه و از دیدگاه آسیایی، تاریخ جهان را برای نسل جوان بازگو می‌کند.",
+    "tags": [
+      "تاریخ جهان",
+      "نهرو",
+      "نامه"
+    ],
+    "cover": "/covers/negahi-be-tarikh-e-jahan.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/39363"
+  },
+  {
+    "id": 36,
+    "slug": "ensan-dar-jostejoy-e-ma-na",
+    "title": "انسان در جستجوی معنا",
+    "authors": [
+      "ویکتور فرانکل"
+    ],
+    "translators": [
+      "امیر لاهوتی"
+    ],
+    "publisher": "نشر جامی",
+    "categorySlug": "psychology",
+    "isbn": "9786001761157",
+    "publishYear": 1405,
+    "pages": 168,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 450000,
+    "discountPercent": 20,
+    "stock": 32,
+    "rating": 4,
+    "ratingCount": 1331,
+    "salesCount": 4440,
+    "description": "ویکتور فرانکل روانپزشک، تجربه‌ی خود در اردوگاه‌های کار اجباری نازی‌ها را روایت می‌کند و از آن، نظریه‌ی معنادرمانی را بیرون می‌کشد. کتابی کوتاه و تأثیرگذار درباره‌ی این‌که چرا انسان می‌تواند در سخت‌ترین شرایط زنده بماند.",
+    "tags": [
+      "روانشناسی",
+      "معنا",
+      "خاطرات"
+    ],
+    "cover": "/covers/ensan-dar-jostejoy-e-ma-na.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/1007"
+  },
+  {
+    "id": 37,
+    "slug": "tafakkor-e-sari-va-kond",
+    "title": "تفکر سریع و کند",
+    "authors": [
+      "دانیل کانمن"
+    ],
+    "translators": [
+      "غلامحسین علی مازندرانی"
+    ],
+    "publisher": "نشر آرایان",
+    "categorySlug": "psychology",
+    "isbn": "9786227173840",
+    "publishYear": 1404,
+    "pages": 632,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 1450000,
+    "discountPercent": 10,
+    "stock": 107,
+    "rating": 4,
+    "ratingCount": 565,
+    "salesCount": 5884,
+    "description": "دانیل کانمن، برنده‌ی نوبل اقتصاد، دو شیوه‌ی تفکر انسان یعنی سریع و شهودی در برابر کند و تحلیلی را بررسی می‌کند. کتاب نشان می‌دهد چرا تصمیم‌های ما اغلب دچار خطا می‌شوند.",
+    "tags": [
+      "روانشناسی شناختی",
+      "تصمیم‌گیری",
+      "کانمن"
+    ],
+    "cover": "/covers/tafakkor-e-sari-va-kond.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/1597"
+  },
+  {
+    "id": 38,
+    "slug": "hoosh-e-hayajani",
+    "title": "هوش هیجانی",
+    "authors": [
+      "دانیل گولمن"
+    ],
+    "translators": [
+      "غلامحسین علی مازندرانی"
+    ],
+    "publisher": "نشر آرایان",
+    "categorySlug": "psychology",
+    "isbn": "9786227173628",
+    "publishYear": 1404,
+    "pages": 447,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 1650000,
+    "discountPercent": 0,
+    "stock": 41,
+    "rating": 4.3,
+    "ratingCount": 2281,
+    "salesCount": 3415,
+    "description": "دانیل گولمن توضیح می‌دهد چرا مهارت شناخت و مدیریت احساسات در موفقیت و روابط انسانی گاهی مهم‌تر از بهره‌ی هوشی است. مثال‌های متعدد از خانواده، مدرسه و محل کار کتاب را کاربردی کرده است.",
+    "tags": [
+      "هوش هیجانی",
+      "روانشناسی",
+      "روابط"
+    ],
+    "cover": "/covers/hoosh-e-hayajani.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/9827"
+  },
+  {
+    "id": 39,
+    "slug": "tahlil-e-raftar-e-motaghabel",
+    "title": "تحلیل رفتار متقابل",
+    "authors": [
+      "اریک برن"
+    ],
+    "translators": [
+      "اسماعیل فصیح"
+    ],
+    "publisher": "فرهنگ نشر نو",
+    "categorySlug": "psychology",
+    "isbn": "9789647443517",
+    "publishYear": 1405,
+    "pages": 466,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 1100000,
+    "discountPercent": 0,
+    "stock": 103,
+    "rating": 4.7,
+    "ratingCount": 2217,
+    "salesCount": 12268,
+    "description": "اریک برن در این کتاب مبانی تحلیل رفتار متقابل را شرح می‌دهد و نشان می‌دهد چگونه نقش‌های والد، بالغ و کودک در گفت‌وگوها و روابط ما ظاهر می‌شوند. مرجعی مفید برای دانشجویان و علاقه‌مندان روان‌شناسی.",
+    "tags": [
+      "روانکاوی",
+      "اریک برن",
+      "روابط"
+    ],
+    "cover": "/covers/tahlil-e-raftar-e-motaghabel.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/5010"
+  },
+  {
+    "id": 40,
+    "slug": "bazi-ha",
+    "title": "بازی‌ها",
+    "authors": [
+      "اریک برن"
+    ],
+    "translators": [
+      "اسماعیل فصیح"
+    ],
+    "publisher": "نشر ذهن‌آویز",
+    "categorySlug": "psychology",
+    "isbn": "9789647390736",
+    "publishYear": 1404,
+    "pages": 240,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 680000,
+    "discountPercent": 0,
+    "stock": 107,
+    "rating": 3.9,
+    "ratingCount": 415,
+    "salesCount": 2073,
+    "description": "الگوهای تکراری و ناخودآگاهی که در روابط انسانی «بازی» نام گرفته‌اند، در این کتاب شناسایی و تحلیل می‌شوند. خواننده می‌تواند رفتارهای روزمره‌ی خود و دیگران را با نگاهی تازه بازبینی کند.",
+    "tags": [
+      "روانشناسی",
+      "اریک برن",
+      "روابط"
+    ],
+    "cover": "/covers/bazi-ha.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/1376"
+  },
+  {
+    "id": 41,
+    "slug": "ghesseha-ye-majid",
+    "title": "قصه‌های مجید",
+    "authors": [
+      "هوشنگ مرادی کرمانی"
+    ],
+    "translators": [],
+    "publisher": "انتشارات معین",
+    "categorySlug": "children",
+    "isbn": "9789645643889",
+    "publishYear": 1404,
+    "pages": 680,
+    "coverType": "گالینگور",
+    "isTranslated": false,
+    "price": 870000,
+    "discountPercent": 30,
+    "stock": 0,
+    "rating": 4.6,
+    "ratingCount": 2062,
+    "salesCount": 2864,
+    "description": "مجموعه‌ی داستان‌های مجید، پسربچه‌ای شیطان و باهوش در یک روستا. هوشنگ مرادی کرمانی با طنز و صمیمیت، خاطرات کودکی و زندگی ساده‌ی روستایی را روایت می‌کند. از محبوب‌ترین کتاب‌های داستان کودک و نوجوان فارسی.",
+    "tags": [
+      "قصه",
+      "مرادی کرمانی",
+      "نوجوان"
+    ],
+    "cover": "/covers/ghesseha-ye-majid.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/14790"
+  },
+  {
+    "id": 42,
+    "slug": "tanur",
+    "title": "تنور",
+    "authors": [
+      "هوشنگ مرادی کرمانی"
+    ],
+    "translators": [],
+    "publisher": "انتشارات معین",
+    "categorySlug": "children",
+    "isbn": "9789645643896",
+    "publishYear": 1404,
+    "pages": 156,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 160000,
+    "discountPercent": 0,
+    "stock": 37,
+    "rating": 4.7,
+    "ratingCount": 1658,
+    "salesCount": 7621,
+    "description": "داستان کوتاهی از هوشنگ مرادی کرمانی با فضای روستایی، زبان شیرین و نگاه مهربان به آدم‌ها. برای شروع آشنایی نوجوان‌ها با نثر روان و صمیمی این نویسنده مناسب است.",
+    "tags": [
+      "قصه",
+      "مرادی کرمانی",
+      "نوجوان"
+    ],
+    "cover": "/covers/tanur.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/14811"
+  },
+  {
+    "id": 43,
+    "slug": "labkhand-e-anar",
+    "title": "لبخند انار",
+    "authors": [
+      "هوشنگ مرادی کرمانی"
+    ],
+    "translators": [],
+    "publisher": "انتشارات معین",
+    "categorySlug": "children",
+    "isbn": "9789645643599",
+    "publishYear": 1404,
+    "pages": 250,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 200000,
+    "discountPercent": 0,
+    "stock": 116,
+    "rating": 4.4,
+    "ratingCount": 1028,
+    "salesCount": 13072,
+    "description": "داستانی از هوشنگ مرادی کرمانی برای نوجوانان که با زبانی ساده، از زندگی و روابط آدم‌ها در محیطی محلی می‌گوید. خواندنش دشوار نیست و حس خوبی از همدلی برجا می‌گذارد.",
+    "tags": [
+      "قصه",
+      "مرادی کرمانی",
+      "نوجوان"
+    ],
+    "cover": "/covers/labkhand-e-anar.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/16336"
+  },
+  {
+    "id": 44,
+    "slug": "shazdeh-koochooloo",
+    "title": "شازده کوچولو",
+    "authors": [
+      "آنتوان دو سنت اگزوپری"
+    ],
+    "translators": [
+      "محمد قاضی"
+    ],
+    "publisher": "انتشارات امیرکبیر",
+    "categorySlug": "children",
+    "isbn": "9789643030254",
+    "publishYear": 1404,
+    "pages": 114,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 350000,
+    "discountPercent": 5,
+    "stock": 61,
+    "rating": 4.2,
+    "ratingCount": 2248,
+    "salesCount": 8815,
+    "description": "خلبانی در صحرا با پسربچه‌ای از سیاره‌ای دیگر آشنا می‌شود که از سفرش به سیاره‌های مختلف می‌گوید. سنت‌اگزوپری با ظاهری کودکانه، درباره‌ی دوستی، مسئولیت و دیدن با قلب می‌نویسد. کتابی برای همه‌ی سنین.",
+    "tags": [
+      "داستان تمثیلی",
+      "ادبیات فرانسه",
+      "دوستی"
+    ],
+    "cover": "/covers/shazdeh-koochooloo.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/433"
+  },
+  {
+    "id": 45,
+    "slug": "heidi",
+    "title": "هایدی",
+    "authors": [
+      "یوهانا اشپیری"
+    ],
+    "translators": [
+      "سارا قدیانی"
+    ],
+    "publisher": "انتشارات قدیانی",
+    "categorySlug": "children",
+    "isbn": "9789644173752",
+    "publishYear": 1399,
+    "pages": 288,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 500000,
+    "discountPercent": 0,
+    "stock": 54,
+    "rating": 3.7,
+    "ratingCount": 827,
+    "salesCount": 6907,
+    "description": "دختربچه‌ی یتیمی در کوهستان‌های آلپ نزد پدربزرگ خود زندگی می‌کند و دنیای او را عوض می‌کند. قصه‌ای دلنشین درباره‌ی طبیعت، مهربانی و دلتنگی برای خانه.",
+    "tags": [
+      "رمان نوجوان",
+      "ادبیات سوئیس",
+      "طبیعت"
+    ],
+    "cover": "/covers/heidi.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/655"
+  },
+  {
+    "id": 46,
+    "slug": "matilda",
+    "title": "ماتیلدا",
+    "authors": [
+      "رولد دال"
+    ],
+    "translators": [
+      "پروین علی پور"
+    ],
+    "publisher": "نشر افق",
+    "categorySlug": "children",
+    "isbn": "9789643693619",
+    "publishYear": 1404,
+    "pages": 276,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 825000,
+    "discountPercent": 0,
+    "stock": 51,
+    "rating": 4.1,
+    "ratingCount": 1045,
+    "salesCount": 8651,
+    "description": "ماتیلدا دختری نابغه است که با پدر و مادری بی‌اعتنا به کتاب و مدیر مدرسه‌ای ترسناک روبه‌رو می‌شود. رولد دال با طنز و خیال‌پردازی نشان می‌دهد کتاب‌خوانی و خردمندی چه قدرتی دارند.",
+    "tags": [
+      "رمان نوجوان",
+      "رولد دال",
+      "طنز"
+    ],
+    "cover": "/covers/matilda.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/328"
+  },
+  {
+    "id": 47,
+    "slug": "charlie-va-karkhaneh-ye-shokolat-sazi",
+    "title": "چارلی و کارخانه‌ی شکلات‌سازی",
+    "authors": [
+      "رولد دال"
+    ],
+    "translators": [
+      "محبوبه نجف خانی"
+    ],
+    "publisher": "نشر افق",
+    "categorySlug": "children",
+    "isbn": "9789643692186",
+    "publishYear": 1404,
+    "pages": 248,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 685000,
+    "discountPercent": 0,
+    "stock": 84,
+    "rating": 4.8,
+    "ratingCount": 2362,
+    "salesCount": 10843,
+    "description": "چارلی، پسر فقیری که برنده‌ی بلیت بازدید از کارخانه‌ی اسرارآمیز ویلی وانکا می‌شود، با دنیایی شگفت‌انگیز و پر از شیرینی روبه‌رو می‌شود. ماجراجویی طنزآمیز و پر از خیال که کودکان زیادی را عاشق کتاب کرده است.",
+    "tags": [
+      "رمان نوجوان",
+      "رولد دال",
+      "فانتزی"
+    ],
+    "cover": "/covers/charlie-va-karkhaneh-ye-shokolat-sazi.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/9394"
+  },
+  {
+    "id": 48,
+    "slug": "joz-va-kol",
+    "title": "جزء و کل",
+    "authors": [
+      "ورنر هایزنبرگ"
+    ],
+    "translators": [
+      "حسین معصومی همدانی"
+    ],
+    "publisher": "مرکز نشر دانشگاهی",
+    "categorySlug": "science",
+    "isbn": "9789640104552",
+    "publishYear": 1404,
+    "pages": 248,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 320000,
+    "discountPercent": 0,
+    "stock": 0,
+    "rating": 4.5,
+    "ratingCount": 893,
+    "salesCount": 9612,
+    "description": "ورنر هایزنبرگ، از بنیان‌گذاران فیزیک کوانتومی، گفت‌وگوهای خود با دانشمندان بزرگ را در قالب خاطرات روایت می‌کند. کتاب علاوه بر ایده‌های علمی، فضای فکری دوران پرتلاطم فیزیک قرن بیستم را نشان می‌دهد.",
+    "tags": [
+      "فیزیک",
+      "گفت‌وگو",
+      "هایزنبرگ"
+    ],
+    "cover": "/covers/joz-va-kol.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/57118"
+  },
+  {
+    "id": 49,
+    "slug": "tarrahi-ye-ashya-ye-rooz-marreh",
+    "title": "طراحی اشیاء روزمره",
+    "authors": [
+      "دونالد نورمن"
+    ],
+    "translators": [
+      "مهدی مقیمی"
+    ],
+    "publisher": "کتاب وارش",
+    "categorySlug": "science",
+    "isbn": "9786006654560",
+    "publishYear": 1401,
+    "pages": 384,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 500000,
+    "discountPercent": 0,
+    "stock": 119,
+    "rating": 4.7,
+    "ratingCount": 116,
+    "salesCount": 1881,
+    "description": "دونالد نورمن توضیح می‌دهد چرا در بعضی در‌ها نمی‌دانیم هل بدهیم یا بکشیم و طراحی خوب چگونه اشتباه کاربر را پیش‌بینی می‌کند. مقدمه‌ای کاربردی برای طراحان و برنامه‌نویسان.",
+    "tags": [
+      "طراحی",
+      "تجربه‌ی کاربری",
+      "مهندسی"
+    ],
+    "cover": "/covers/tarrahi-ye-ashya-ye-rooz-marreh.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/28924"
+  },
+  {
+    "id": 50,
+    "slug": "charkh-e-jahan-chegune-mi-charkhad",
+    "title": "چرخ جهان چگونه می‌چرخد؟",
+    "authors": [
+      "واتسلاف اسمیل"
+    ],
+    "translators": [
+      "علیرضا شفیعی نسب"
+    ],
+    "publisher": "نشر ترجمان",
+    "categorySlug": "science",
+    "isbn": "9786225734395",
+    "publishYear": 1403,
+    "pages": 256,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 198000,
+    "discountPercent": 0,
+    "stock": 19,
+    "rating": 4.7,
+    "ratingCount": 1731,
+    "salesCount": 3834,
+    "description": "واتسلاف اسمیل با داده و استدلال دقیق نشان می‌دهد که تمدن مدرن به چه منابعی مانند انرژی، فولاد و غذا وابسته است. کتابی برای کسانی که می‌خواهند واقعیت‌های پشت صحنه‌ی دنیای امروز را بدانند.",
+    "tags": [
+      "انرژی",
+      "تکنولوژی",
+      "اقتصاد"
+    ],
+    "cover": "/covers/charkh-e-jahan-chegune-mi-charkhad.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/138523"
+  },
+  {
+    "id": 51,
+    "slug": "zhen-e-khod-khah",
+    "title": "ژن خودخواه",
+    "authors": [
+      "ریچارد داکینز"
+    ],
+    "translators": [
+      "شهلا باقری"
+    ],
+    "publisher": "نشر اختران",
+    "categorySlug": "science",
+    "isbn": "9789642071630",
+    "publishYear": 1399,
+    "pages": 581,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 1150000,
+    "discountPercent": 0,
+    "stock": 116,
+    "rating": 3.4,
+    "ratingCount": 730,
+    "salesCount": 1982,
+    "description": "ریچارد داکینز در این کتاب تکامل را از دیدگاه ژن‌ها توضیح می‌دهد و مفهوم «میم» را برای انتقال فرهنگی ایده‌ها معرفی می‌کند. اثری تأثیرگذار در علوم زیستی که با زبانی همه‌فهم نوشته شده است.",
+    "tags": [
+      "زیست‌شناسی",
+      "تکامل",
+      "داکینز"
+    ],
+    "cover": "/covers/zhen-e-khod-khah.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/1484"
+  },
+  {
+    "id": 52,
+    "slug": "manshae-anvae",
+    "title": "منشاء انواع",
+    "authors": [
+      "چارلز داروین"
+    ],
+    "translators": [
+      "نورالدین فرهیخته"
+    ],
+    "publisher": "نگارستان کتاب",
+    "categorySlug": "science",
+    "isbn": "9786005541977",
+    "publishYear": 1403,
+    "pages": 618,
+    "coverType": "گالینگور",
+    "isTranslated": true,
+    "price": 1850000,
+    "discountPercent": 18,
+    "stock": 67,
+    "rating": 4.5,
+    "ratingCount": 468,
+    "salesCount": 1677,
+    "description": "کتاب بنیادین چارلز داروین که نظریه‌ی انتخاب طبیعی و تکامل گونه‌ها را بر پایه‌ی مشاهدات فراوان توضیح می‌دهد. با وجود قدمت، هنوز برای فهم زیست‌شناسی مدرن اهمیت دارد.",
+    "tags": [
+      "تکامل",
+      "داروین",
+      "زیست‌شناسی"
+    ],
+    "cover": "/covers/manshae-anvae.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/31361"
+  },
+  {
+    "id": 53,
+    "slug": "donyaye-sophie",
+    "title": "دنیای سوفی",
+    "authors": [
+      "یوستین گوردر"
+    ],
+    "translators": [
+      "هانیه احمدزاده"
+    ],
+    "publisher": "نشر پارمیس",
+    "categorySlug": "philosophy",
+    "isbn": "9786008708292",
+    "publishYear": 1397,
+    "pages": 680,
+    "coverType": "گالینگور",
+    "isTranslated": true,
+    "price": 1000000,
+    "discountPercent": 40,
+    "stock": 53,
+    "rating": 4.4,
+    "ratingCount": 54,
+    "salesCount": 12916,
+    "description": "دختر نوجوانی نامه‌هایی درباره‌ی فلسفه دریافت می‌کند و به‌تدریج با اندیشه‌ی فیلسوفان از یونان باستان تا امروز آشنا می‌شود. یوستین گوردر تاریخ فلسفه را در قالب رمان معمایی روایت کرده است.",
+    "tags": [
+      "تاریخ فلسفه",
+      "رمان فلسفی",
+      "نوجوان"
+    ],
+    "cover": "/covers/donyaye-sophie.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/329"
+  },
+  {
+    "id": 54,
+    "slug": "dar-setayesh-e-batalat",
+    "title": "در ستایش بطالت",
+    "authors": [
+      "برتراند راسل"
+    ],
+    "translators": [
+      "محمدرضا خانی"
+    ],
+    "publisher": "انتشارات نیلوفر",
+    "categorySlug": "philosophy",
+    "isbn": "9789644486241",
+    "publishYear": 1404,
+    "pages": 36,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 75000,
+    "discountPercent": 0,
+    "stock": 2,
+    "rating": 4.1,
+    "ratingCount": 1464,
+    "salesCount": 5429,
+    "description": "برتراند راسل در این مقاله‌ی معروف استدلال می‌کند که کار کمتر و اوقات فراغت بیشتر می‌تواند به شادی و تمدن بیشتر منجر شود. متنی کوتاه، بامزه و جسورانه.",
+    "tags": [
+      "مقاله",
+      "راسل",
+      "کار و فراغت"
+    ],
+    "cover": "/covers/dar-setayesh-e-batalat.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/14955"
+  },
+  {
+    "id": 55,
+    "slug": "masael-e-falsafe",
+    "title": "مسائل فلسفه",
+    "authors": [
+      "برتراند راسل"
+    ],
+    "translators": [
+      "منوچهر بزرگمهر"
+    ],
+    "publisher": "انتشارات خوارزمی",
+    "categorySlug": "philosophy",
+    "isbn": "9789644871290",
+    "publishYear": 1405,
+    "pages": 200,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 620000,
+    "discountPercent": 0,
+    "stock": 91,
+    "rating": 3.9,
+    "ratingCount": 286,
+    "salesCount": 4527,
+    "description": "مقدمه‌ای روشن بر پرسش‌های بنیادین فلسفه مانند وجود واقعیت، دانش و حقیقت. راسل با زبانی ساده، خواننده‌ی بی‌پیشینه را وارد گفت‌وگوی فلسفی می‌کند.",
+    "tags": [
+      "معرفت‌شناسی",
+      "راسل",
+      "مقدمه"
+    ],
+    "cover": "/covers/masael-e-falsafe.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/14205"
+  },
+  {
+    "id": 56,
+    "slug": "egzistansialism-va-asalat-e-bashar",
+    "title": "اگزیستانسیالیسم و اصالت بشر",
+    "authors": [
+      "ژان پل سارتر"
+    ],
+    "translators": [
+      "مصطفی رحیمی"
+    ],
+    "publisher": "انتشارات نیلوفر",
+    "categorySlug": "philosophy",
+    "isbn": "9789644480232",
+    "publishYear": 1404,
+    "pages": 184,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 225000,
+    "discountPercent": 35,
+    "stock": 71,
+    "rating": 3.4,
+    "ratingCount": 1507,
+    "salesCount": 5124,
+    "description": "متن سخنرانی ژان‌پل سارتر درباره‌ی این‌که اگزیستانسیالیسم چیست و چرا انسان به آزادی و مسئولیت محکوم است. کوتاه‌ترین راه برای آشنایی با اندیشه‌ی او.",
+    "tags": [
+      "اگزیستانسیالیسم",
+      "سارتر",
+      "آزادی"
+    ],
+    "cover": "/covers/egzistansialism-va-asalat-e-bashar.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/987"
+  },
+  {
+    "id": 57,
+    "slug": "jomhur",
+    "title": "جمهور",
+    "authors": [
+      "افلاطون"
+    ],
+    "translators": [
+      "فواد روحانی"
+    ],
+    "publisher": "نشر نگاه",
+    "categorySlug": "philosophy",
+    "isbn": "9786222673024",
+    "publishYear": 1404,
+    "pages": 504,
+    "coverType": "گالینگور",
+    "isTranslated": true,
+    "price": 1750000,
+    "discountPercent": 0,
+    "stock": 101,
+    "rating": 3.7,
+    "ratingCount": 209,
+    "salesCount": 9784,
+    "description": "گفت‌وگوی سقراط درباره‌ی عدالت و ساختار شهر آرمانی، شامل تمثیل غار و نقش فیلسوف‌شاه. از آثار بنیادین فلسفه‌ی سیاسی که پایه‌ی بسیاری از بحث‌های بعدی بوده است.",
+    "tags": [
+      "افلاطون",
+      "سیاست",
+      "فلسفه‌ی یونان"
+    ],
+    "cover": "/covers/jomhur.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/1163"
+  },
+  {
+    "id": 58,
+    "slug": "hasti-va-zaman",
+    "title": "هستی و زمان",
+    "authors": [
+      "مارتین هایدگر"
+    ],
+    "translators": [
+      "عبدالکریم رشیدیان"
+    ],
+    "publisher": "نشر نی",
+    "categorySlug": "philosophy",
+    "isbn": "9789641851394",
+    "publishYear": 1405,
+    "pages": 680,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 1900000,
+    "discountPercent": 0,
+    "stock": 0,
+    "rating": 4.5,
+    "ratingCount": 56,
+    "salesCount": 12251,
+    "description": "اثر اصلی مارتین هایدگر درباره‌ی معنای «بودن» و رابطه‌ی انسان با زمان. متنی دشوار و تأثیرگذار بر پدیدارشناسی و فلسفه‌ی قرن بیستم که معمولاً با راهنمای مطالعه خوانده می‌شود.",
+    "tags": [
+      "هایدگر",
+      "هستی‌شناسی",
+      "فلسفه‌ی معاصر"
+    ],
+    "cover": "/covers/hasti-va-zaman.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/1149"
+  },
+  {
+    "id": 59,
+    "slug": "adat-haye-atomi",
+    "title": "عادت‌های اتمی",
+    "authors": [
+      "جیمز کلیر"
+    ],
+    "translators": [
+      "هادی بهمنی"
+    ],
+    "publisher": "نشر نوین توسعه",
+    "categorySlug": "self-development",
+    "isbn": "9786008738701",
+    "publishYear": 1405,
+    "pages": 273,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 790000,
+    "discountPercent": 15,
+    "stock": 79,
+    "rating": 3.7,
+    "ratingCount": 1509,
+    "salesCount": 4878,
+    "description": "جیمز کلیر نشان می‌دهد تغییرهای کوچک اما مداوم چگونه به نتایج بزرگ می‌رسند و چطور عادت‌های خوب بسازیم و عادت‌های بد را کنار بگذاریم. راهکارها ساده و قابل اجراست.",
+    "tags": [
+      "عادت",
+      "بهره‌وری",
+      "پرفروش"
+    ],
+    "cover": "/covers/adat-haye-atomi.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/12672"
+  },
+  {
+    "id": 60,
+    "slug": "honar-e-zendegi-kardan",
+    "title": "هنر زندگی کردن",
+    "authors": [
+      "تیک نات هان"
+    ],
+    "translators": [
+      "حسین ارا"
+    ],
+    "publisher": "نشر مون",
+    "categorySlug": "self-development",
+    "isbn": "9786225914865",
+    "publishYear": 1405,
+    "pages": 176,
+    "coverType": "گالینگور",
+    "isTranslated": true,
+    "price": 690000,
+    "discountPercent": 0,
+    "stock": 25,
+    "rating": 4.2,
+    "ratingCount": 1718,
+    "salesCount": 7036,
+    "description": "تیک نات هان، راهب ذن، تمرین‌های ساده‌ی ذهن‌آگاهی را برای زندگی روزمره معرفی می‌کند. کتاب به کاهش اضطراب و بودن در لحظه‌ی حال کمک می‌کند.",
+    "tags": [
+      "ذهن‌آگاهی",
+      "آرامش",
+      "تیک نات هان"
+    ],
+    "cover": "/covers/honar-e-zendegi-kardan.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/60535"
+  },
+  {
+    "id": 61,
+    "slug": "niroy-e-hal",
+    "title": "نیروی حال",
+    "authors": [
+      "اکهارت تله"
+    ],
+    "translators": [
+      "هنگامه آذرمی"
+    ],
+    "publisher": "کلک آزادگان",
+    "categorySlug": "self-development",
+    "isbn": "9789647974745",
+    "publishYear": 1404,
+    "pages": 264,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 800000,
+    "discountPercent": 0,
+    "stock": 14,
+    "rating": 4.7,
+    "ratingCount": 1451,
+    "salesCount": 10653,
+    "description": "اکهارت تله خواننده را به زندگی در لحظه‌ی حال و رها کردن نگرانی درباره‌ی گذشته و آینده دعوت می‌کند. کتاب در قالب پرسش و پاسخ و مثال‌های ساده نوشته شده است.",
+    "tags": [
+      "ذهن‌آگاهی",
+      "معنویت",
+      "آرامش"
+    ],
+    "cover": "/covers/niroy-e-hal.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/1102"
+  },
+  {
+    "id": 62,
+    "slug": "aeen-e-doost-yabi",
+    "title": "آیین دوست‌یابی",
+    "authors": [
+      "دیل کارنگی"
+    ],
+    "translators": [
+      "حسن حسینی"
+    ],
+    "publisher": "انتشارات قدیانی",
+    "categorySlug": "self-development",
+    "isbn": "9786002511492",
+    "publishYear": 1403,
+    "pages": 384,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 750000,
+    "discountPercent": 22,
+    "stock": 2,
+    "rating": 4.3,
+    "ratingCount": 2081,
+    "salesCount": 7887,
+    "description": "دیل کارنگی اصولی ساده برای ارتباط بهتر با دیگران، جلب همکاری و دوست‌یابی ارائه می‌دهد. مثال‌های فراوان کتاب آن را به یکی از پرفروش‌ترین‌های توسعه‌ی فردی تبدیل کرده است.",
+    "tags": [
+      "ارتباط",
+      "کارنگی",
+      "کلاسیک"
+    ],
+    "cover": "/covers/aeen-e-doost-yabi.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/2321"
+  },
+  {
+    "id": 63,
+    "slug": "kar-e-amigh",
+    "title": "کار عمیق",
+    "authors": [
+      "کال نیوپورت"
+    ],
+    "translators": [],
+    "publisher": "نشر نوین توسعه",
+    "categorySlug": "self-development",
+    "isbn": "9786226840118",
+    "publishYear": 1405,
+    "pages": 256,
+    "coverType": "شومیز",
+    "isTranslated": false,
+    "price": 690000,
+    "discountPercent": 0,
+    "stock": 5,
+    "rating": 3.7,
+    "ratingCount": 1650,
+    "salesCount": 5117,
+    "description": "کال نیوپورت استدلال می‌کند که توانایی تمرکز عمیق در دنیای پر از حواس‌پرتی مهارتی کمیاب و ارزشمند است و راه‌هایی برای پرورش آن ارائه می‌دهد.",
+    "tags": [
+      "تمرکز",
+      "بهره‌وری",
+      "کار"
+    ],
+    "cover": "/covers/kar-e-amigh.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/14063"
+  },
+  {
+    "id": 64,
+    "slug": "tarz-e-fekr",
+    "title": "طرز فکر",
+    "authors": [
+      "کارول اس دویک"
+    ],
+    "translators": [
+      "شهلا ثریاصفت"
+    ],
+    "publisher": "نشر نوین توسعه",
+    "categorySlug": "self-development",
+    "isbn": "9786009597352",
+    "publishYear": 1405,
+    "pages": 272,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 590000,
+    "discountPercent": 8,
+    "stock": 23,
+    "rating": 3.9,
+    "ratingCount": 2352,
+    "salesCount": 3134,
+    "description": "کارول دوئک میان ذهنیت ثابت و ذهنیت رشد تمایز می‌گذارد و نشان می‌دهد باور ما درباره‌ی توانایی‌هایمان چگونه بر یادگیری و موفقیت اثر می‌گذارد.",
+    "tags": [
+      "ذهنیت رشد",
+      "یادگیری",
+      "روانشناسی"
+    ],
+    "cover": "/covers/tarz-e-fekr.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/20960"
+  },
+  {
+    "id": 65,
+    "slug": "sarsakhti",
+    "title": "سرسختی",
+    "authors": [
+      "آنجلا داکورث"
+    ],
+    "translators": [
+      "سمانه سیدی"
+    ],
+    "publisher": "نشر نوین توسعه",
+    "categorySlug": "self-development",
+    "isbn": "9786009684359",
+    "publishYear": 1405,
+    "pages": 340,
+    "coverType": "شومیز",
+    "isTranslated": true,
+    "price": 890000,
+    "discountPercent": 0,
+    "stock": 67,
+    "rating": 4.2,
+    "ratingCount": 1469,
+    "salesCount": 2937,
+    "description": "آنجلا داکورث با تکیه بر پژوهش نشان می‌دهد ترکیب شور و پشتکار بلندمدت بیش از استعداد صرف به موفقیت می‌انجامد.",
+    "tags": [
+      "پشتکار",
+      "موفقیت",
+      "روانشناسی"
+    ],
+    "cover": "/covers/sarsakhti.jpg",
+    "sourceUrl": "https://www.iranketab.ir/book/13366"
+  }
+]

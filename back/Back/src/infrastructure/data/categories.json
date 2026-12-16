@@ -1,0 +1,12 @@
+[
+  { "slug": "iranian-novel", "name": "رمان ایرانی" },
+  { "slug": "persian-classics", "name": "ادبیات کلاسیک فارسی" },
+  { "slug": "translated-novel", "name": "رمان ترجمه" },
+  { "slug": "contemporary-poetry", "name": "شعر معاصر" },
+  { "slug": "history", "name": "تاریخ" },
+  { "slug": "psychology", "name": "روانشناسی" },
+  { "slug": "children", "name": "کودک و نوجوان" },
+  { "slug": "science", "name": "علمی و عمومی" },
+  { "slug": "philosophy", "name": "فلسفه" },
+  { "slug": "self-development", "name": "توسعه فردی" }
+]
