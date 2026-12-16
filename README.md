@@ -4,6 +4,8 @@
 
 پروژه‌ی پایانی دوره‌ی **React** — یک فروشگاه کتاب آنلاین کامل با رابط کاربری راست‌به‌چپ (RTL) و فارسی که شامل **فرانت‌اند (React + Vite)** و **بک‌اند (Express + TypeScript)** است.
 
+> فرانت‌اند به **جاوااسکریپت** نوشته شده و بک‌اند به **TypeScript**.
+
 ---
 
 ## 📁 ساختار پروژه
@@ -54,10 +56,10 @@ bookshop/
 
 ## 🛠️ تکنولوژی‌ها
 
-| بخش | تکنولوژی |
-|---|---|
-| فرانت‌اند | React 19, Vite, Redux Toolkit, React Router, Fetch API, Vazirmatn |
-| بک‌اند | Express 5, TypeScript, Zod, Swagger UI, sharp |
+| بخش | زبان | تکنولوژی |
+|---|---|---|
+| فرانت‌اند | JavaScript (JSX) | React 19, Vite, Redux Toolkit, React Router, Fetch API, Vazirmatn |
+| بک‌اند | TypeScript | Express 5, Zod, Swagger UI, sharp |
 
 ---
 
