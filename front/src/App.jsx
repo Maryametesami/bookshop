@@ -1,5 +1,6 @@
 import HomePage from "./pages/HomePage"
 import BooksPage from "./pages/BooksPage"
+import Books from "./pages/Books"
 import BookPage from "./pages/BookPage"
 import CartPage from "./pages/CartPage"
 import CategoriesPage from "./pages/CategoriesPage"
@@ -18,6 +19,7 @@ function App() {
           <Route element={<Layout/>}>
             <Route path="/" element={<HomePage/>}/>
             <Route path="/books" element={<BooksPage/>}/>
+            <Route path="/books2" element={<Books/>}/>
             <Route path="/categories/:slug" element={<CategoriesPage/>}/>
             <Route path="/books/:id" element={<BookPage/>}/>
             <Route path="/favorites" element={<FavoritesPage/>}/>
