@@ -58,3 +58,4 @@ export const {addToCart,decreaseFromCart,increaseToCart,removeFromCart,clearCart
 export default cartSlice.reducer;
 export const selectCartItems = (state) => state.cart.items;
 export const selectTotalCartCount = (state) => state.cart.items.reduce((sum,item)=>sum+item.quantity , 0);
+export const selectTotalCartPrice = (state) => state.cart.items.reduce((sum,item)=>sum+(item.quantity*item.finalPrice),0);
